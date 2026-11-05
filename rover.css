@@ -237,6 +237,11 @@
   letter-spacing: 0.06em;
 }
 
+a.rp-card:hover { border-color: var(--accent); }
+a.rp-card:hover .project-cta {
+  background: var(--accent);
+  color: var(--bg);
+}
 /* ─── RESPONSIVE ─────────────────────────────────── */
 @media (max-width: 900px) {
   .rover-hero { padding: 0 2rem 3rem; }

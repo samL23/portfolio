@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Non-Pneumatic Wheel — Samuel Lavictoire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="rover.css" />
+  <link rel="stylesheet" href="wheel.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">SL /</div>
+    <ul class="nav-links">
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:samuellavictoire1@gmail.com" class="nav-cta">Get in touch</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="rover-hero">
+    <div class="rover-hero-inner">
+      <a href="rover.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15,18 9,12 15,6"/></svg>
+        BACK TO ROVER PROJECT
+      </a>
+      <h1 class="rover-hero-title">Non-Pneumatic Wheel —<br><em>Compliant Spoke Design</em></h1>
+</div>
+  </div>
+
+  <main class="wheel-main">
+
+    <!-- PROBLEM -->
+    <section class="wheel-section">
+      <h2 class="wheel-h2">Problem &amp; objectives</h2>
+      <div class="wheel-cols">
+        <p>
+          The non-pneumatic tire project covers the simulation and design of a compliant spoke
+          geometry, and the design of a wheel hub that mounts to the drive shaft.
+        </p>
+        <div>
+          <h3 class="wheel-h3">Primary objectives</h3>
+          <ul class="wheel-list">
+            <li>Decrease the weight of the wheel assembly</li>
+            <li>Swap to a non-pneumatic tire (NPT) for increased consistency</li>
+          </ul>
+          <h3 class="wheel-h3">Secondary objectives</h3>
+          <ul class="wheel-list">
+            <li>Expand FEA analysis knowledge</li>
+            <li>Run tensile tests and obtain empirical material properties</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="wheel-section">
+      <h2 class="wheel-h2">Process</h2>
+      <ol class="wheel-steps">
+        <li><strong>Requirements</strong><span>Load, terrain and mass targets. <em class="todo">[add 1 line]</em></span></li>
+        <li><strong>Material testing</strong><span>Tensile tests on two polyurethanes to get real stress–strain data.</span></li>
+        <li><strong>Spoke geometry exploration</strong><span>Candidate geometries compared in ANSYS. <em class="todo">[add 1 line]</em></span></li>
+        <li><strong>Prototype &amp; iterate</strong><span>Cast prototypes and refine. <em class="todo">[add 1 line]</em></span></li>
+        <li><strong>Hub design</strong><span>Hub that mounts the wheel to the drive shaft. <em class="todo">[add 1 line]</em></span></li>
+      </ol>
+    </section>
+
+    <!-- MATERIAL TESTING -->
+    <section class="wheel-section">
+      <h2 class="wheel-h2">Material testing</h2>
+      <div class="wheel-cols">
+        <div>
+          <p>
+            In service, the tire sees large stress with low to medium strain, and it is unclear whether that
+            strain can be treated as linear elastic. Because of that, I tested two Smooth-On polyurethanes,
+            PMC-770 and PMC-780 (marketed as tough, rigid industrial rubbers), and used the results as inputs to the FEA.
+          </p>
+          <p>
+            Standard dog-bone specimens were cast in a two-part 3D-printed mold. To limit air bubbles, the mixed
+            polyurethane was degassed in a vacuum chamber before pouring, then injected with a syringe to improve
+            flow at the inlet.
+          </p>
+        </div>
+       <figure class="wheel-fig">
+        <img src="assets/dogbone_sample.png" alt="Two-part 3D-printed dog-bone mold with cast polyurethane specimens">
+        <figcaption>Two-part printed mold and cast specimens.</figcaption>
+    </figure>
+      </div>
+
+      <div class="wheel-cols">
+        <figure class="wheel-fig">
+         <img src="assets/test_setup.jpg" alt="Instron testing setup">
+          <figcaption>Instron tensile setup. <span class="todo">[standard, speed, load cell]</span></figcaption>
+        </figure>
+        <p class="todo">[Short note on test setup: standard, crosshead speed, load cell, number of specimens.]</p>
+      </div>
+
+      <figure class="wheel-fig">
+        <div class="tc-wrap" id="tensile-chart"></div>
+        <figcaption>Average stress–strain curves from Instron tensile tests. Hover to read values. <span class="todo">[note linear vs. nonlinear region]</span></figcaption>
+      </figure>
+
+      <div class="wheel-table-wrap">
+        <table class="wheel-table">
+          <thead>
+            <tr><th>Property</th><th>PMC-770</th><th>PMC-780</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Samples tested</td><td class="todo">[n]</td><td class="todo">[n]</td></tr>
+            <tr><td>Young's modulus</td><td class="todo">[MPa]</td><td class="todo">[MPa]</td></tr>
+            <tr><td>Yield / ultimate stress</td><td class="todo">[MPa]</td><td class="todo">[MPa]</td></tr>
+            <tr><td>Elongation at break</td><td class="todo">[%]</td><td class="todo">[%]</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="wheel-note"><strong>How it was used:</strong> <span class="todo">[e.g. the measured curve was fitted to a material model and used in every FEA run]</span></p>
+    </section>
+
+    <!-- SIMULATION -->
+    <section class="wheel-section">
+      <h2 class="wheel-h2">Simulation &amp; design</h2>
+      <div class="wheel-cols">
+        <p class="todo">[Describe the spoke geometries explored, the FEA setup (loads, contacts, material model) and what drove the final choice.]</p>
+        <figure class="wheel-fig">
+          <div class="rp-image-placeholder"><span>IMAGE: SPOKE GEOMETRIES / FEA STRESS PLOT</span></div>
+          <figcaption>Geometry comparison under load.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FABRICATION + RESULTS -->
+    <section class="wheel-section">
+      <h2 class="wheel-h2">Fabrication &amp; results</h2>
+      <div class="wheel-cols">
+        <figure class="wheel-fig">
+          <div class="rp-image-placeholder"><span>PHOTO: FINISHED WHEEL</span></div>
+          <figcaption>Final prototype.</figcaption>
+        </figure>
+        <p class="todo">[FEA vs. measured results, mass achieved, what worked, what you would change next.]</p>
+      </div>
+    </section>
+
+    <!-- REPORT -->
+    <section class="wheel-section wheel-report">
+      <h2 class="wheel-h2">Full report</h2>
+      <p>The complete write-up covers the full test data and simulation setup.</p>
+      <a href="assets/wheel_report.pdf" target="_blank" class="btn-primary" style="display:inline-block;margin-top:1rem;">Download report (PDF)</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Samuel Lavictoire · <a href="rover.html">Back to rover project</a></p>
+    <p>Ottawa, ON · <a href="mailto:samuellavictoire1@gmail.com">samuellavictoire1@gmail.com</a></p>
+  </footer>
+
+  <script src="tensile-data.js"></script>
+  <script src="wheel-chart.js"></script>
+</body>
+</html>
