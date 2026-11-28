@@ -118,9 +118,24 @@
     <section class="wheel-section">
       <h2 class="wheel-h2">Simulation &amp; design</h2>
       <div class="wheel-cols">
-        <p class="todo">[Describe the spoke geometries explored, the FEA setup (loads, contacts, material model) and what drove the final choice.]</p>
+        <div>
+        <p>
+        The analysis is a nonlinear static structural simulation ran in Ansys Mechanical. The wheel assembly consisted of 2 parts, a stiff wheel hub
+        and a deformable spoke (polyurethane) modeld with a Neo-Hookean hyperelastic material model from obtained from experimental data.
+        </p>
+        <ul class="wheel-list">
+          <li>Boundary Conditions:
+              <li style="margin-left: 30px;">Vertical downward load applied at the hub center</li>
+              <li style="margin-left: 30px;">Fixed rigid ground surface</li>
+          </li>
+          <li>Large deflections enabled</li>
+          <li class="num">674,891 total nodes</li>
+          <li>Time stepping: Automatic time stepping</li>
+        </ul>
+        </div>
+        
         <figure class="wheel-fig">
-          <img src="assets/npt_sim.png" alt="FEA results on wheel under static load. maximum displacement of 9mm">
+          <img src="assets/npt_sim.webp" alt="FEA results on wheel under static load. maximum displacement of 9mm">
           <figcaption>Geometry comparison under load.</figcaption>
         </figure>
       </div>
@@ -129,6 +144,7 @@
     <!-- FABRICATION + RESULTS -->
     <section class="wheel-section">
       <h2 class="wheel-h2">Fabrication &amp; results</h2>
+
       <div class="wheel-cols">
         <figure class="wheel-fig">
          <img src="assets/fabrication_cad.png" alt="CAD render of wheel mold">
@@ -136,6 +152,47 @@
         </figure>
         <p class="todo">[FEA vs. measured results, mass achieved, what worked, what you would change next.]</p>
       </div>
+
+      <div class="wheel-cols">
+        <div>
+        <p>
+        The analysis is a nonlinear static structural simulation ran in Ansys Mechanical. The wheel assembly consisted of 2 parts, a stiff wheel hub
+        and a deformable spoke (polyurethane) modeld with a Neo-Hookean hyperelastic material model from obtained from experimental data.
+        </p>
+
+        </div>
+        
+        <figure class="wheel-fig">
+          <img src="assets/npt_fab.webp" alt="Mold fabrication">
+          <figcaption>WHeel mold assembly</figcaption>
+        </figure>
+      </div>
+
+      
+      <div class="wheel-cols">
+        <figure class="wheel-fig">
+         <img src="assets/npt_fab2.webp" alt="CAD render of wheel mold">
+          <figcaption>Final prototype.</figcaption>
+        </figure>
+        <p class="todo">[FEA vs. measured results, mass achieved, what worked, what you would change next.]</p>
+      </div>
+      
+      
+      <div class="wheel-cols">
+        <div>
+        <p>
+        The analysis is a nonlinear static structural simulation ran in Ansys Mechanical. The wheel assembly consisted of 2 parts, a stiff wheel hub
+        and a deformable spoke (polyurethane) modeld with a Neo-Hookean hyperelastic material model from obtained from experimental data.
+        </p>
+
+        </div>
+        
+        <figure class="wheel-fig">
+          <img src="assets/final_rover.png" alt="Mold fabrication">
+          <figcaption>Final wheel design on rover</figcaption>
+        </figure>
+      </div>
+
     </section>
 
     <!-- REPORT -->
