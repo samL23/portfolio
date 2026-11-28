@@ -107,7 +107,11 @@
           </tbody>
         </table>
       </div>
-      <p class="wheel-note"><strong>How it was used:</strong> <span class="todo">[e.g. the measured curve was fitted to a material model and used in every FEA run]</span></p>
+      <p class="wheel-note"><strong>How it was used:</strong> <span class=""> <br>
+        The tensile test data for the material was imported into Ansys and fitted to the neo-hookean hyperelastic model. <br>
+        Initial Shear Modulus μ: <span class="num">1.3987 × 10<sup>6</sup></span> Pa <br>
+        Incompressibility parameter D<sub>1</sub>: <span class="num">1.4 × 10<sup>-8</sup></span> Pa<sup>-1</sup>
+      </span></p>
     </section>
 
     <!-- SIMULATION -->
@@ -116,7 +120,7 @@
       <div class="wheel-cols">
         <p class="todo">[Describe the spoke geometries explored, the FEA setup (loads, contacts, material model) and what drove the final choice.]</p>
         <figure class="wheel-fig">
-          <div class="rp-image-placeholder"><span>IMAGE: SPOKE GEOMETRIES / FEA STRESS PLOT</span></div>
+          <img src="assets/npt_sim.png" alt="FEA results on wheel under static load. maximum displacement of 9mm">
           <figcaption>Geometry comparison under load.</figcaption>
         </figure>
       </div>
