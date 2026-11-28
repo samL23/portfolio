@@ -236,12 +236,25 @@
   border-radius: 2px;
   letter-spacing: 0.06em;
 }
-
-a.rp-card:hover { border-color: var(--accent); }
-a.rp-card:hover .project-cta {
+.project-cta {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: var(--ff-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   background: var(--accent);
   color: var(--bg);
+  border: 1px solid rgba(74,240,196,0.3);
+  padding: 0.4rem 1rem;
+  border-radius: 2px;
+  transition: background 0.2s, color 0.2s;
 }
+a.project-card:hover .project-cta {
+  background: var(--bg);
+  color: var(--accent);
+}
+
 /* ─── RESPONSIVE ─────────────────────────────────── */
 @media (max-width: 900px) {
   .rover-hero { padding: 0 2rem 3rem; }
