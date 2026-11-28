@@ -60,18 +60,6 @@
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="wheel-section">
-      <h2 class="wheel-h2">Process</h2>
-      <ol class="wheel-steps">
-        <li><strong>Requirements</strong><span>Load, terrain and mass targets. <em class="todo">[add 1 line]</em></span></li>
-        <li><strong>Material testing</strong><span>Tensile tests on two polyurethanes to get real stress–strain data.</span></li>
-        <li><strong>Spoke geometry exploration</strong><span>Candidate geometries compared in ANSYS. <em class="todo">[add 1 line]</em></span></li>
-        <li><strong>Prototype &amp; iterate</strong><span>Cast prototypes and refine. <em class="todo">[add 1 line]</em></span></li>
-        <li><strong>Hub design</strong><span>Hub that mounts the wheel to the drive shaft. <em class="todo">[add 1 line]</em></span></li>
-      </ol>
-    </section>
-
     <!-- MATERIAL TESTING -->
     <section class="wheel-section">
       <h2 class="wheel-h2">Material testing</h2>
@@ -90,21 +78,20 @@
         </div>
        <figure class="wheel-fig">
         <img src="assets/dogbone_sample.png" alt="Two-part 3D-printed dog-bone mold with cast polyurethane specimens">
-        <figcaption>Two-part printed mold and cast specimens.</figcaption>
+        <figcaption>Casted dogbone samples of PMC770 and PMC780.</figcaption>
     </figure>
       </div>
 
       <div class="wheel-cols">
         <figure class="wheel-fig">
          <img src="assets/test_setup.jpg" alt="Instron testing setup">
-          <figcaption>Instron tensile setup. <span class="todo">[standard, speed, load cell]</span></figcaption>
+          <figcaption>Instron tensile setup. <span class="todo">rate: 10.00 mm/min, Temperature: 18.00 C</span></figcaption>
         </figure>
-        <p class="todo">[Short note on test setup: standard, crosshead speed, load cell, number of specimens.]</p>
       </div>
 
       <figure class="wheel-fig">
         <div class="tc-wrap" id="tensile-chart"></div>
-        <figcaption>Average stress–strain curves from Instron tensile tests. Hover to read values. <span class="todo">[note linear vs. nonlinear region]</span></figcaption>
+        <figcaption>Average of 3, stress–strain curves from Instron tensile tests for PMC-770 and PMC-780. </figcaption>
       </figure>
 
       <div class="wheel-table-wrap">
@@ -113,10 +100,10 @@
             <tr><th>Property</th><th>PMC-770</th><th>PMC-780</th></tr>
           </thead>
           <tbody>
-            <tr><td>Samples tested</td><td class="todo">[n]</td><td class="todo">[n]</td></tr>
+            <tr><td>Samples tested</td><td class="todo">3</td><td class="todo">3</td></tr>
             <tr><td>Young's modulus</td><td class="todo">[MPa]</td><td class="todo">[MPa]</td></tr>
-            <tr><td>Yield / ultimate stress</td><td class="todo">[MPa]</td><td class="todo">[MPa]</td></tr>
-            <tr><td>Elongation at break</td><td class="todo">[%]</td><td class="todo">[%]</td></tr>
+            <tr><td>Yield / ultimate stress</td><td class="todo">4.57 MPa</td><td class="todo">5.96 MPa</td></tr>
+            <tr><td>Elongation at break</td><td class="todo">579 %</td><td class="todo">470 %</td></tr>
           </tbody>
         </table>
       </div>
